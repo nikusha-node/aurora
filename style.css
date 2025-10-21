@@ -19,7 +19,12 @@ header {
 
 .header-left {
     color: white;
-    font-size: 20px;
+    font-size: 50px;
+}
+
+.header-left a {
+    text-decoration-line: none;
+    color: white;
 }
 
 .header-middle a{
